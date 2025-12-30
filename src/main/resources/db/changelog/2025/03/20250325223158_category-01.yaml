@@ -1,0 +1,23 @@
+databaseChangeLog:
+    - changeSet:
+        id: Category-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: category
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: name
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: products
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

@@ -1,0 +1,43 @@
+databaseChangeLog:
+    - changeSet:
+        id: ShippingAddress-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: shippingaddress
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: streetAddress
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: city
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: state
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: postalCode
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: country
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: order
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

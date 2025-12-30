@@ -1,0 +1,20 @@
+package com.eshop.dto.review.request;
+
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
+
+import com.eshop.model.Product;
+import com.eshop.model.User;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ReviewRequest {
+    private String comment;
+    private int rating;
+    private Product product;
+    private User user;
+
+
+}

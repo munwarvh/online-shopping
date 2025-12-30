@@ -1,0 +1,33 @@
+databaseChangeLog:
+    - changeSet:
+        id: Order-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: order
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: totalAmount
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: status
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: user
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: orderItems
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

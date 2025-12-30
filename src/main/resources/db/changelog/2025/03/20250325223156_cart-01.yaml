@@ -1,0 +1,23 @@
+databaseChangeLog:
+    - changeSet:
+        id: Cart-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: cart
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: user
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: products
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

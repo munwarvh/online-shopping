@@ -1,0 +1,23 @@
+databaseChangeLog:
+    - changeSet:
+        id: User-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: user
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: name
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: surname
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

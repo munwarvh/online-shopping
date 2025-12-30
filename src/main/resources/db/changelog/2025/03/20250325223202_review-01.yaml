@@ -1,0 +1,33 @@
+databaseChangeLog:
+    - changeSet:
+        id: Review-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: review
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: comment
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: rating
+                        type: INT
+                        constraints:
+                            nullable: false
+                    - column:
+                        name: product
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: user
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

@@ -1,0 +1,28 @@
+databaseChangeLog:
+    - changeSet:
+        id: CartItem-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: cartitem
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: quantity
+                        type: INT
+                        constraints:
+                            nullable: false
+                    - column:
+                        name: cart
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: product
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true

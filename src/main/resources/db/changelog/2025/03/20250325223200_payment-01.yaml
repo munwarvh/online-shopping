@@ -1,0 +1,33 @@
+databaseChangeLog:
+    - changeSet:
+        id: Payment-01
+        author: autoapigen
+        changes:
+            - createTable:
+                tableName: payment
+                columns:
+                    - column:
+                        name: id
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: amount
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: paymentMethod
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: status
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
+                    - column:
+                        name: order
+                        type: VARCHAR(255)
+                        constraints:
+                            nullable: true
